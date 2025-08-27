@@ -1,0 +1,8 @@
+SELECT location, avg(employees)
+FROM startups
+GROUP BY location
+having avg(employees) > 500;
+
+
+
+
